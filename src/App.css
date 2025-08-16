@@ -1,0 +1,204 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #fafafa;
+  color: #222;
+}
+
+.app {
+  text-align: center;
+}
+
+/* Hero Banner */
+.hero {
+  background: url("https://images.unsplash.com/photo-1519389950473-47ba0277781c") center/cover no-repeat;
+  color: white;
+  padding: 90px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  margin-bottom: 25px;
+}
+
+.cta-btn {
+  background: white;
+  color: #ee0979;
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: #f5f5f5;
+}
+
+/* Body Content */
+.body-content {
+  padding: 70px 20px;
+}
+
+.body-content h2 {
+  font-size: 2.2rem;
+  margin-bottom: 35px;
+}
+
+.posts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.post {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 15px;
+  padding: 20px;
+  max-width: 320px;
+  flex: 1 1 300px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.06);
+  text-align: left;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.post:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 12px 20px rgba(0, 0, 0, 0.1);
+}
+
+.post img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.post h3 {
+  margin: 10px 0;
+}
+
+.post a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #ee0979;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.post a:hover {
+  text-decoration: underline;
+}
+
+/* FAQ Section */
+.faq {
+  background: #fff;
+  padding: 60px 20px;
+  margin-top: 50px;
+}
+
+.faq h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.faq-item {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 15px;
+  border-left: 4px solid #ff6a00;
+  text-align: left;
+  background: #fdfdfd;
+  border-radius: 8px;
+}
+
+.faq-item h4 {
+  margin-bottom: 8px;
+  color: #ee0979;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: #ddd;
+  padding: 25px;
+  margin-top: 60px;
+}
+
+.footer .socials {
+  margin-top: 10px;
+}
+
+.footer .socials a {
+  margin: 0 12px;
+  color: #bbb;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer .socials a:hover {
+  color: #fff;
+}
+
+/* =====================
+   RESPONSIVE DESIGN
+   ===================== */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .posts {
+    justify-content: space-around;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero {
+    padding: 60px 20px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .posts {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .post {
+    max-width: 90%;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .cta-btn {
+    font-size: 0.9rem;
+    padding: 10px 20px;
+  }
+
+  .footer {
+    font-size: 0.85rem;
+  }
+}
